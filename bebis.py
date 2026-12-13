@@ -35,13 +35,12 @@ F_OZEL = os.path.join(KLASOR, "ozel_besinler.csv")
 
 def yukle():
     if os.path.exists(F_ANA):
-        df = pd.read_csv(F_ANA, on_bad_lines="skip")
-        if "Kategori" not in df.columns:
-            df = pd.read_csv(F_ANA, names=K, header=None, on_bad_lines="skip")
+        df = pd.read_csv(F_ANA, names=K, header=0, on_bad_lines="skip")
     else:
         df = pd.DataFrame([["Meyveler", "Elma (Taze)", 52, 13.8, 0.3, 0.2, 2.4, 0.1, 6, 4.6]], columns=K)
     if os.path.exists(F_OZEL):
-        df = pd.concat([df, pd.read_csv(F_OZEL, on_bad_lines="skip")], ignore_index=True)
+        df_oz = pd.read_csv(F_OZEL, names=K, header=0, on_bad_lines="skip")
+        df = pd.concat([df, df_oz], ignore_index=True)
     return df.dropna(subset=["Besin Adı"])
 
 db = yukle()
@@ -80,7 +79,7 @@ with t1:
         m6.metric("Demir", f"{dfp[K[7]].sum():.2f} mg")
         m7.metric("Kalsiyum", f"{dfp[K[8]].sum():.1f} mg")
         m8.metric("C Vitamini", f"{dfp[K[9]].sum():.1f} mg")
-        st.download_button(f"📥 {danisan} Raporu İndir (CSV)", dfp.to_csv(index=False).encode("utf-8-sig"), f"{danisan}.csv", "text/csv")
+        st.download_button(f"📥 {danisan} Raporu İndir (Excel)", dfp.to_csv(index=False, sep=";", decimal=",").encode("utf-8-sig"), f"{danisan}.csv", "text/csv")
 
 with t2:
     st.subheader("Türkiye Değişim Listeleri Hesaplayıcı")
@@ -116,10 +115,9 @@ with t3:
         yli, yfe, yca, ycv = k5.number_input("Lif", 0.0), k6.number_input("Demir", 0.0), k7.number_input("Kalsiyum", 0.0), k8.number_input("C Vitamini", 0.0)
         if st.form_submit_button("Kalıcı Kaydet") and ya.strip():
             ykayit = pd.DataFrame([[yk, ya.strip().replace(",", " -"), yen, ykh, ypr, yya, yli, yfe, yca, ycv]], columns=K)
-            (pd.concat([pd.read_csv(F_OZEL, on_bad_lines="skip"), ykayit], ignore_index=True) if os.path.exists(F_OZEL) else ykayit).to_csv(F_OZEL, index=False)
+            (pd.concat([pd.read_csv(F_OZEL, names=K, header=0, on_bad_lines="skip"), ykayit], ignore_index=True) if os.path.exists(F_OZEL) else ykayit).to_csv(F_OZEL, index=False)
             st.success(f"'{ya}' kaydedildi! Sayfayı yenileyin.")
 
 with t4:
     ara = st.text_input("Besin Ara...")
     st.dataframe(db[db["Besin Adı"].str.contains(ara, case=False, na=False)] if ara else db, use_container_width=True)
-
