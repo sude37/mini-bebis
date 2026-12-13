@@ -1,0 +1,155 @@
+Kategori,Besin Adı,Enerji (kkal),Karbonhidrat (g),Protein (g),Yağ (g),Lif (g),Demir (mg),Kalsiyum (mg),C Vitamini (mg)
+Süt Ürünleri,Süt (Tam Yağlı),61,4.7,3.2,3.3,0.0,0.0,115,1.0
+Süt Ürünleri,Süt (Yarım Yağlı),46,4.8,3.3,1.5,0.0,0.0,120,1.0
+Süt Ürünleri,Süt (Yağsız/Light),34,5.0,3.4,0.1,0.0,0.0,122,1.0
+Süt Ürünleri,Yoğurt (Tam Yağlı),66,4.5,3.5,3.8,0.0,0.1,118,0.5
+Süt Ürünleri,Yoğurt (Yarım Yağlı),63,4.7,3.5,3.3,0.0,0.1,121,0.5
+Süt Ürünleri,Süzme Yoğurt,115,4.2,6.5,8.0,0.0,0.1,140,0.4
+Süt Ürünleri,Ayran,37,2.8,2.0,1.9,0.0,0.1,75,0.3
+Süt Ürünleri,Kefir (Sade),52,4.5,3.3,2.2,0.0,0.1,120,0.5
+Süt Ürünleri,Cacık,45,3.2,2.1,2.6,0.4,0.2,68,2.5
+Süt Ürünleri,Beyaz Peynir (Tam Yağlı),289,2.5,17.5,23.0,0.0,0.4,450,0.0
+Süt Ürünleri,Beyaz Peynir (Yarım Yağlı),210,2.8,19.0,13.5,0.0,0.4,480,0.0
+Süt Ürünleri,Kaşar Peyniri (Taze),353,1.5,27.0,26.6,0.0,0.6,700,0.0
+Süt Ürünleri,Eski Kaşar,395,1.2,29.5,30.0,0.0,0.7,750,0.0
+Süt Ürünleri,Lor Peyniri (Tuzsuz),98,3.4,11.1,4.3,0.0,0.2,83,0.0
+Süt Ürünleri,Tulum Peyniri,365,1.8,24.5,28.5,0.0,0.5,620,0.0
+Süt Ürünleri,Dil Peyniri,295,2.0,24.0,21.0,0.0,0.4,580,0.0
+Süt Ürünleri,Labne Peyniri,198,3.8,5.8,17.8,0.0,0.2,110,0.0
+Et/Yumurta/Balık,Yumurta (Haşlanmış),155,1.1,12.6,10.6,0.0,1.2,50,0.0
+Et/Yumurta/Balık,Yumurta (Sahanda/Tereyağlı),195,1.1,12.4,15.2,0.0,1.2,52,0.0
+Et/Yumurta/Balık,Menemen,115,4.2,6.8,7.9,1.1,1.0,32,18.0
+Et/Yumurta/Balık,Tavuk Göğsü (Izgara/Haşlama),165,0.0,31.0,3.6,0.0,1.0,15,0.0
+Et/Yumurta/Balık,Tavuk But (Derisiz, Pişmiş),185,0.0,26.0,8.5,0.0,1.3,15,0.0
+Et/Yumurta/Balık,Hindi Göğsü (Izgara),135,0.0,29.5,1.5,0.0,1.4,14,0.0
+Et/Yumurta/Balık,Dana Biftek / Antrikot (Izgara),250,0.0,27.5,15.0,0.0,2.8,16,0.0
+Et/Yumurta/Balık,Dana Kuşbaşı (Haşlama/Sote),215,0.0,28.0,11.0,0.0,2.7,15,0.0
+Et/Yumurta/Balık,Dana Kıyma (Orta Yağlı, Pişmiş),254,0.0,26.0,16.0,0.0,2.6,18,0.0
+Et/Yumurta/Balık,Kuzu Eti (Pirzola/Kuşbaşı),282,0.0,24.5,20.0,0.0,2.1,17,0.0
+Et/Yumurta/Balık,Izgara Köfte (Dana),245,5.5,21.0,15.2,0.4,2.3,24,0.5
+Et/Yumurta/Balık,Dana Ciğer (Izgara/Sote),175,3.8,26.5,5.2,0.0,6.5,11,1.5
+Et/Yumurta/Balık,Dana Sucuk (Izgara),395,1.5,18.5,35.0,0.0,2.1,22,0.0
+Et/Yumurta/Balık,Pastırma (Çemensiz),250,1.0,29.5,14.0,0.0,3.4,18,0.0
+Et/Yumurta/Balık,Somon Balığı (Fırın/Izgara),206,0.0,22.1,12.4,0.0,0.8,13,0.0
+Et/Yumurta/Balık,Hamsi (Izgara/Buğulama),150,0.0,21.5,6.8,0.0,3.2,147,0.0
+Et/Yumurta/Balık,Levrek (Izgara/Fırın),124,0.0,23.6,2.6,0.0,0.5,18,0.0
+Et/Yumurta/Balık,Çipura (Izgara/Fırın),135,0.0,22.5,4.5,0.0,0.6,25,0.0
+Et/Yumurta/Balık,Palamut (Izgara/Fırın),168,0.0,24.0,7.5,0.0,1.8,20,0.0
+Et/Yumurta/Balık,Ton Balığı (Suda, Süzülmüş),116,0.0,25.5,0.8,0.0,1.5,11,0.0
+Kurubaklagiller,Kuru Fasulye (Yemek),142,19.5,7.8,3.5,6.0,2.0,28,1.5
+Kurubaklagiller,Nohut (Yemek),164,23.0,7.5,4.6,6.5,2.4,45,1.2
+Kurubaklagiller,Yeşil Mercimek (Yemek),128,18.2,8.1,2.5,7.2,3.1,22,1.8
+Kurubaklagiller,Barbunya Pilaki,148,18.8,6.8,4.9,6.2,2.1,36,2.5
+Kurubaklagiller,Mercimek Köftesi,165,24.5,6.2,4.5,5.4,2.2,24,6.5
+Kurubaklagiller,Humus,177,14.3,7.9,9.6,6.0,2.4,38,1.0
+Ekmek ve Tahıllar,Beyaz Ekmek,265,51.0,8.2,1.8,2.4,1.4,40,0.0
+Ekmek ve Tahıllar,Tam Buğday Ekmeği,247,41.0,13.0,3.4,7.0,2.5,107,0.0
+Ekmek ve Tahıllar,Çavdar Ekmeği,259,48.3,8.5,3.3,5.8,2.8,73,0.0
+Ekmek ve Tahıllar,Kepek Ekmeği,242,44.0,9.8,2.5,6.5,2.4,78,0.0
+Ekmek ve Tahıllar,Ekşi Mayalı Köy Ekmeği,252,48.0,9.0,1.6,4.2,2.0,45,0.0
+Ekmek ve Tahıllar,Lavaş / Tortilla Ekmeği,295,55.0,8.0,4.5,2.8,1.8,55,0.0
+Ekmek ve Tahıllar,Simit (Susamlı),310,56.0,9.5,5.2,3.1,2.1,65,0.0
+Ekmek ve Tahıllar,Poğaça (Peynirli),355,41.0,8.5,17.5,1.8,1.3,85,0.0
+Ekmek ve Tahıllar,Açma (Sade),375,46.0,7.8,17.8,1.6,1.2,40,0.0
+Ekmek ve Tahıllar,Yulaf Ezmesi,379,67.7,13.2,6.5,10.1,4.3,52,0.0
+Ekmek ve Tahıllar,Bulgur Pilavı,118,22.5,3.5,1.8,3.2,1.0,12,0.5
+Ekmek ve Tahıllar,Pirinç Pilavı,165,28.0,2.7,4.5,0.5,0.4,10,0.0
+Ekmek ve Tahıllar,Makarna (Haşlanmış),131,25.0,5.0,1.1,1.8,0.7,7,0.0
+Ekmek ve Tahıllar,Erişte (Haşlanmış/Tereyağlı),158,26.5,5.2,3.4,1.9,0.9,14,0.0
+Ekmek ve Tahıllar,Kuskus (Pişmiş),112,23.2,3.8,0.2,1.4,0.4,8,0.0
+Ekmek ve Tahıllar,Kestane (Haşlanmış/Közlenmiş),195,43.0,2.8,1.4,5.1,1.1,27,26.0
+Çorba ve Yemekler,Mercimek Çorbası,68,10.2,3.8,1.4,2.5,1.1,14,1.2
+Çorba ve Yemekler,Ezogelin Çorbası,72,11.4,3.6,1.5,2.2,1.0,16,1.5
+Çorba ve Yemekler,Tarhana Çorbası,64,10.5,2.4,1.5,1.4,0.7,28,2.5
+Çorba ve Yemekler,Yayla Çorbası,58,7.5,2.3,2.1,0.3,0.2,55,0.2
+Çorba ve Yemekler,Domates Çorbası,52,7.8,1.4,1.8,1.1,0.4,18,8.5
+Çorba ve Yemekler,Tavuk Suyu Çorbası (Şehriyeli),55,6.8,3.2,1.6,0.4,0.4,10,0.2
+Çorba ve Yemekler,Sebze Çorbası,42,6.5,1.3,1.2,1.8,0.5,22,7.0
+Çorba ve Yemekler,Zeytinyağlı Taze Fasulye,65,6.2,1.6,3.8,2.9,0.8,35,8.5
+Çorba ve Yemekler,Zeytinyağlı Yaprak Sarma,145,21.0,2.5,5.6,3.4,1.5,48,4.0
+Çorba ve Yemekler,Zeytinyağlı Biber Dolma,110,16.5,2.2,3.9,2.5,0.9,22,38.0
+Çorba ve Yemekler,Zeytinyağlı Enginar,85,8.5,2.1,4.8,4.2,0.9,34,7.5
+Çorba ve Yemekler,Zeytinyağlı Pırasa,72,8.8,1.4,3.5,2.4,1.1,42,6.0
+Çorba ve Yemekler,Zeytinyağlı Kereviz,68,8.2,1.3,3.4,2.3,0.6,38,5.5
+Çorba ve Yemekler,İmambayıldı,98,6.5,1.4,7.5,2.8,0.6,18,5.5
+Çorba ve Yemekler,Karnıyarık (Kıymalı),138,6.8,7.4,9.2,2.6,1.1,19,6.2
+Çorba ve Yemekler,Ispanak Yemeği (Pişmiş),48,4.5,3.1,2.1,2.4,3.4,130,9.0
+Çorba ve Yemekler,Kabak Yemeği (Pişmiş),44,5.2,1.5,1.9,1.6,0.5,24,7.5
+Çorba ve Yemekler,Türlü (Etli Sebze Yemeği),92,7.2,5.8,4.4,2.5,1.1,26,9.5
+Çorba ve Yemekler,Tas Kebabı (Etli Patatesli),145,8.5,12.5,6.8,1.5,1.6,16,5.0
+Çorba ve Yemekler,Kabak Mücver (Fırın),112,11.5,5.4,4.8,1.6,0.8,42,7.5
+Çorba ve Yemekler,Kayseri Mantısı (Yoğurtlu),195,24.5,8.2,7.1,1.4,1.1,45,0.5
+Çorba ve Yemekler,Lahmacun,225,28.5,9.8,7.8,2.1,1.8,28,3.5
+Çorba ve Yemekler,Kıymalı Pide,265,31.0,11.5,10.2,1.9,1.9,32,2.5
+Çorba ve Yemekler,Peynirli Gözleme,255,32.0,9.5,9.8,1.8,1.2,145,0.5
+Çorba ve Yemekler,Su Böreği (Peynirli),275,27.5,10.5,13.5,1.2,1.1,165,0.0
+Sebzeler,Domates (Taze),18,3.9,0.9,0.2,1.2,0.3,10,13.7
+Sebzeler,Salatalık,15,3.6,0.7,0.1,0.5,0.3,16,2.8
+Sebzeler,Yeşil Sivri Biber,22,4.6,0.9,0.2,1.7,0.4,10,80.4
+Sebzeler,Kırmızı Kapya Biber,31,6.0,1.0,0.3,2.1,0.4,7,127.7
+Sebzeler,Havuç (Çiğ),41,9.6,0.9,0.2,2.8,0.3,33,5.9
+Sebzeler,Brokoli (Haşlanmış),35,7.2,2.4,0.4,3.3,0.7,40,64.9
+Sebzeler,Karnabahar (Haşlanmış),23,4.1,1.8,0.5,2.3,0.3,16,44.3
+Sebzeler,Ispanak (Çiğ),23,3.6,2.9,0.4,2.2,2.7,99,28.1
+Sebzeler,Marul / Kıvırcık,15,2.9,1.4,0.2,1.3,0.9,36,9.2
+Sebzeler,Roka,25,3.7,2.6,0.7,1.6,1.5,160,15.0
+Sebzeler,Maydanoz,36,6.3,3.0,0.8,3.3,6.2,138,133.0
+Sebzeler,Taze Soğan,32,7.3,1.8,0.2,2.6,1.5,72,18.8
+Sebzeler,Kuru Soğan,40,9.3,1.1,0.1,1.7,0.2,23,7.4
+Sebzeler,Kırmızı Lahana,31,7.4,1.4,0.2,2.1,0.8,45,57.0
+Sebzeler,Beyaz Lahana,25,5.8,1.3,0.1,2.5,0.5,40,36.6
+Sebzeler,Kırmızı Pancar (Haşlanmış),44,10.0,1.7,0.2,2.0,0.8,16,3.6
+Sebzeler,Mantar (Kültür, Pişmiş),28,5.3,2.2,0.5,2.2,1.7,6,4.0
+Sebzeler,Bezelye (Haşlanmış),84,15.6,5.4,0.4,5.5,1.5,27,14.2
+Sebzeler,Mısır (Haşlanmış),96,21.0,3.4,1.5,2.4,0.5,3,5.5
+Sebzeler,Mevsim Salata (Yağsız),20,4.1,1.0,0.2,1.5,0.5,22,15.0
+Sebzeler,Patates (Haşlanmış),87,20.1,1.9,0.1,1.8,0.3,5,13.0
+Sebzeler,Patates Kızartması,312,41.4,3.4,14.7,3.8,0.8,18,4.7
+Meyveler,Elma (Taze),52,13.8,0.3,0.2,2.4,0.1,6,4.6
+Meyveler,Muz,89,22.8,1.1,0.3,2.6,0.3,5,8.7
+Meyveler,Portakal,47,11.8,0.9,0.1,2.4,0.1,40,53.2
+Meyveler,Mandalina,53,13.3,0.8,0.3,1.8,0.2,37,26.7
+Meyveler,Greyfurt,42,10.7,0.8,0.1,1.6,0.1,22,31.2
+Meyveler,Çilek,32,7.7,0.7,0.3,2.0,0.4,16,58.8
+Meyveler,Karpuz,30,7.6,0.6,0.2,0.4,0.2,7,8.1
+Meyveler,Kavun,34,8.2,0.8,0.2,0.9,0.2,9,36.7
+Meyveler,Üzüm (Taze),69,18.1,0.7,0.2,0.9,0.4,10,3.2
+Meyveler,Kiraz,63,16.0,1.1,0.2,2.1,0.4,13,7.0
+Meyveler,Vişne,50,12.2,1.0,0.3,1.6,0.3,16,10.0
+Meyveler,Şeftali,39,9.5,0.9,0.3,1.5,0.3,6,6.6
+Meyveler,Kayısı (Taze),48,11.1,1.4,0.4,2.0,0.4,13,10.0
+Meyveler,Erik (Yeşil/Kırmızı),46,11.4,0.7,0.3,1.4,0.2,6,9.5
+Meyveler,Armut,57,15.2,0.4,0.1,3.1,0.2,9,4.3
+Meyveler,Ayva,57,15.3,0.4,0.1,1.9,0.7,11,15.0
+Meyveler,Nar,83,18.7,1.7,1.2,4.0,0.3,10,10.2
+Meyveler,Kivi,61,14.7,1.1,0.5,3.0,0.3,34,92.7
+Meyveler,İncir (Taze),74,19.2,0.8,0.3,2.9,0.4,35,2.0
+Meyveler,İncir (Kuru),249,63.9,3.3,0.9,9.8,2.0,162,1.2
+Meyveler,Kuru Kayısı,241,62.6,3.4,0.5,7.3,2.7,55,1.0
+Meyveler,Kuru Üzüm,299,79.2,3.1,0.5,3.7,1.9,50,2.3
+Meyveler,Hurma,282,75.0,2.5,0.4,8.0,1.0,39,0.4
+Meyveler,Böğürtlen / Ahududu,43,9.6,1.4,0.5,5.3,0.6,29,21.0
+Meyveler,Ananas,50,13.1,0.5,0.1,1.4,0.3,13,47.8
+Yağ ve Kuruyemiş,Zeytinyağı,884,0.0,0.0,100.0,0.0,0.6,1,0.0
+Yağ ve Kuruyemiş,Ayçiçek Yağı,884,0.0,0.0,100.0,0.0,0.0,0,0.0
+Yağ ve Kuruyemiş,Tereyağı,717,0.1,0.9,81.1,0.0,0.0,24,0.0
+Yağ ve Kuruyemiş,Siyah Zeytin,115,6.3,0.8,10.7,3.2,3.3,88,0.9
+Yağ ve Kuruyemiş,Yeşil Zeytin,145,3.8,1.0,15.3,3.3,0.5,52,0.0
+Yağ ve Kuruyemiş,Avokado,160,8.5,2.0,14.7,6.7,0.6,12,10.0
+Yağ ve Kuruyemiş,Ceviz İçi,654,13.7,15.2,65.2,6.7,2.9,98,1.3
+Yağ ve Kuruyemiş,Badem (Çiğ),579,21.6,21.2,49.9,12.5,3.7,269,0.0
+Yağ ve Kuruyemiş,Fındık İçi,628,16.7,15.0,60.8,9.7,4.7,114,6.3
+Yağ ve Kuruyemiş,Yer Fıstığı,567,16.1,25.8,49.2,8.5,4.6,92,0.0
+Yağ ve Kuruyemiş,Antep Fıstığı,562,27.2,20.2,45.3,10.6,3.9,105,5.6
+Yağ ve Kuruyemiş,Kabak Çekirdeği,559,10.7,30.2,49.0,6.0,8.8,46,1.9
+Yağ ve Kuruyemiş,Ay Çekirdeği İçi,584,20.0,20.8,51.5,8.6,5.3,78,1.4
+Yağ ve Kuruyemiş,Tahin,595,21.2,17.0,53.8,9.3,9.0,426,0.0
+Tatlı ve İçecekler,Bal,304,82.4,0.3,0.0,0.2,0.4,6,0.5
+Tatlı ve İçecekler,Üzüm Pekmezi,293,71.0,1.2,0.1,0.5,10.0,400,0.0
+Tatlı ve İçecekler,Reçel (Çilek/Vişne),278,68.8,0.4,0.1,1.1,0.5,20,8.0
+Tatlı ve İçecekler,Bitter Çikolata (%70),598,45.9,7.8,42.6,10.9,11.9,73,0.0
+Tatlı ve İçecekler,Sütlaç (Fırın),135,21.5,3.8,3.6,0.2,0.2,105,0.3
+Tatlı ve İçecekler,Güllaç,168,26.0,4.5,5.1,0.4,0.3,125,0.4
+Tatlı ve İçecekler,Baklava (Fıstıklı),428,48.5,6.8,23.2,2.1,1.4,35,0.0
+Tatlı ve İçecekler,Türk Kahvesi (Şekersiz, 100ml),2,0.0,0.1,0.0,0.0,0.1,2,0.0
+Tatlı ve İçecekler,Siyah Çay (Şekersiz, 100ml),1,0.2,0.0,0.0,0.0,0.0,0,0.0
