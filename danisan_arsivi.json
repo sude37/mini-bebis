@@ -1,9 +1,18 @@
 {
   "Vaka Analizi #1": {
-    "cins": "Erkek",
-    "yas": 57,
-    "boy": 181,
-    "kilo": 83.0,
+    "cins": "Kadın",
+    "yas": 30,
+    "boy": 170,
+    "kilo": 70.0,
+    "klinik_durum": "Sağlıklı / Standart",
+    "alerjenler": [],
+    "liste": []
+  },
+  "Vaka Analizi #2": {
+    "cins": "Kadın",
+    "yas": 30,
+    "boy": 180,
+    "kilo": 80.0,
     "klinik_durum": "Sağlıklı / Standart",
     "alerjenler": [],
     "liste": []

@@ -262,6 +262,33 @@ OLCULER = {
         "1 Avuç Kuruyemiş / Leblebi (30 g)": 30,
         "1 Küçük Paket Cips / Patlamış Mısır (45 g)": 45
     },
+    "Kuruyemişler": {
+        "Manuel Gram / ml": 1,
+        "1 Avuç Kuruyemiş (30 g)": 30,
+        "1 Adet Tam Ceviz İçi (5 g)": 5,
+        "10 Adet Badem / Fındık / Kaju (12 g)": 12,
+        "1 Tatlı Kaşığı Tohum / Chia / Keten (5 g)": 5,
+        "1 Çorba / Yemek Kaşığı (15 g)": 15,
+        "1 Küçük Kase (60 g)": 60
+    },
+    "Sos ve Çeşniler": {
+        "Manuel Gram / ml": 1,
+        "1 Tatlı Kaşığı Salça / Sos (10 g)": 10,
+        "1 Çay Kaşığı (5 g)": 5,
+        "1 Çorba / Yemek Kaşığı (20 g)": 20,
+        "1 Paket Tek Kullanımlık Sos (12 g)": 12
+    },
+    "Hamur İşleri ve Sokak Lezzetleri": {
+        "Manuel Gram / ml": 1,
+        "1 Adet / Porsiyon (200 g)": 200,
+        "1 Adet Sigara Böreği / İçli Köfte (45 g)": 45,
+        "1 Dilim Börek / Simit / Poğaça (100 g)": 100,
+        "1 Adet Lahmacun / Dürüm / Gözleme (160 g)": 160,
+        "1 Büyük Porsiyon Pide / Kumpir (300 g)": 300
+    },
+
+
+
     "İçecekler": {
         "Manuel Gram / ml": 1,
         "1 Türk Kahvesi Fincanı (70 ml)": 70,
@@ -292,6 +319,17 @@ PAKET_MENULER = {
     "Hafif Şişman / Fazla Kilolu (Ilımlı Enerji Kısıtlı - ~1550 kkal)": [("Sabah Kahvaltısı", "Yumurta (Haşlanmış)", "1 x Orta Boy (50 g)", 50), ("Sabah Kahvaltısı", "Lor Peyniri (Tuzsuz)", "2 x Yemek Kaşığı (40 g)", 40), ("Sabah Kahvaltısı", "Tam Buğday Ekmeği", "1 x İnce Dilim (25 g)", 25), ("Sabah Kahvaltısı", "Salatalık", "1 x Orta Boy (100 g)", 100), ("Sabah Kahvaltısı", "Yeşil Zeytin", "5 x Adet (15 g)", 15), ("Ara Öğün (Kuşluk)", "Portakal", "1 x Orta Boy (150 g)", 150), ("Öğle Yemeği", "Sebze Çorbası", "1 x Kepçe (200 ml)", 200), ("Öğle Yemeği", "Izgara Köfte (Dana)", "3 x Köfte Kadar (90 g)", 90), ("Öğle Yemeği", "Mevsim Salata (Yağsız)", "1 x Kase (150 g)", 150), ("Öğle Yemeği", "Ayran", "1 x Su Bardağı (200 ml)", 200), ("Ara Öğün (İkindi)", "Yoğurt (Yarım Yağlı)", "1 x Kase (150 g)", 150), ("Ara Öğün (İkindi)", "Badem (Çiğ)", "10 x Adet (10 g)", 10), ("Akşam Yemeği", "Ispanak Yemeği", "1 x Porsiyon (200 g)", 200), ("Akşam Yemeği", "Tam Buğday Ekmeği", "1 x İnce Dilim (25 g)", 25), ("Akşam Yemeği", "Yoğurt (Yarım Yağlı)", "1 x Kase (150 g)", 150), ("Gece Öğünü", "Kivi", "1 x Orta Boy (100 g)", 100)],
     "Obez (Klinik Zayıflatma & Yüksek Posa/Protein - ~1300 kkal)": [("Sabah Kahvaltısı", "Yumurta (Haşlanmış)", "1 x Orta Boy (50 g)", 50), ("Sabah Kahvaltısı", "Beyaz Peynir (Yarım Yağlı)", "1 x Kibrit Kutusu (30 g)", 30), ("Sabah Kahvaltısı", "Çavdar Ekmeği", "1 x İnce Dilim (25 g)", 25), ("Sabah Kahvaltısı", "Domates (Taze)", "1 x Orta Boy (100 g)", 100), ("Sabah Kahvaltısı", "Yeşil Sivri Biber", "2 x Adet (50 g)", 50), ("Ara Öğün (Kuşluk)", "Elma", "1 x Küçük Boy (100 g)", 100), ("Öğle Yemeği", "Tavuk Göğsü (Izgara)", "1 x Porsiyon (120 g)", 120), ("Öğle Yemeği", "Mevsim Salata (Yağsız)", "1 x Büyük Kase (200 g)", 200), ("Öğle Yemeği", "Zeytinyağı", "1 x Tatlı Kaşığı (5 g)", 5), ("Öğle Yemeği", "Ayran", "1 x Su Bardağı (200 ml)", 200), ("Ara Öğün (İkindi)", "Kefir (Sade)", "1 x Su Bardağı (200 ml)", 200), ("Ara Öğün (İkindi)", "Ceviz İçi", "2 x Tam Ceviz (10 g)", 10), ("Akşam Yemeği", "Kabak Yemeği", "1 x Porsiyon (200 g)", 200), ("Akşam Yemeği", "Yoğurt (Yarım Yağlı)", "1 x Kase (150 g)", 150), ("Akşam Yemeği", "Çavdar Ekmeği", "1 x İnce Dilim (25 g)", 25)]
 }
+if "bekleyen_yukleme" in st.session_state:
+    veri = st.session_state.pop("bekleyen_yukleme")
+    st.session_state.list = veri.get("liste", [])
+    st.session_state["k_danisan"] = veri.get("ad_kod", "Vaka Analizi #1")
+    st.session_state["k_cins"] = veri.get("cins", "Kadın")
+    st.session_state["k_yas"] = int(veri.get("yas", 25))
+    st.session_state["k_boy"] = int(veri.get("boy", 165))
+    st.session_state["k_kilo"] = float(veri.get("kilo", 60.0))
+    st.session_state["k_tanı"] = veri.get("klinik_durum", "Sağlıklı / Standart")
+    st.session_state["k_alerjen"] = veri.get("alerjenler", [])
+
 
 with st.sidebar:
     st.header("🎓 Akademik & Klinik Bilgiler")
@@ -299,19 +337,19 @@ with st.sidebar:
     bolum = st.text_input("Kurum / Bölüm", "Beslenme ve Diyetetik Bölümü")
     st.divider()
     st.header("🩺 Klinik Tanı & Alerjen Kalkanı")
-    klinik_durum = st.selectbox("Klinik Tanı / Özel Durum", ["Sağlıklı / Standart", "Tip 2 Diyabet (CHO Kontrollü)", "Hipertansiyon (DASH Diyeti)", "Demir Eksikliği Anemisi", "Gebelik (2. ve 3. Trimester)", "Emziklilik Dönemi"])
-    alerjenler = st.multiselect("Alerjen / İntolerans Kısıtları", ["Gluten (Çölyak)", "Laktoz / Süt Ürünleri", "Kuruyemiş / Yağlı Tohum", "Yumurta"])
+    tanilar = ["Sağlıklı / Standart", "Tip 2 Diyabet (CHO Kontrollü)", "Hipertansiyon (DASH Diyeti)", "Demir Eksikliği Anemisi", "Gebelik (2. ve 3. Trimester)", "Emziklilik Dönemi"]
+    klinik_durum = st.selectbox("Klinik Tanı / Özel Durum", tanilar, key="k_tanı")
+    alerjenler = st.multiselect("Alerjen / İntolerans Kısıtları", ["Gluten (Çölyak)", "Laktoz / Süt Ürünleri", "Kuruyemiş / Yağlı Tohum", "Yumurta"], key="k_alerjen")
     st.divider()
     st.header("👤 Danışan Antropometrisi")
-    danisan = st.text_input("Danışan Kodu / Adı", "Vaka Analizi #1")
-    
-
-    cins = st.selectbox("Cinsiyet", ["Kadın", "Erkek"])
-    yas = st.number_input("Yaş (yıl)", 1, 120, 25)
-    boy = st.number_input("Boy Uzunluğu (cm)", 50, 250, 165)
-    kilo = st.number_input("Vücut Ağırlığı (kg)", 10.0, 300.0, 60.0, 0.5)
+    danisan = st.text_input("Danışan Kodu / Adı", "Vaka Analizi #1", key="k_danisan")
+    cins = st.selectbox("Cinsiyet", ["Kadın", "Erkek"], key="k_cins")
+    yas = st.number_input("Yaş (yıl)", 1, 120, 25, key="k_yas")
+    boy = st.number_input("Boy Uzunluğu (cm)", 50, 250, 165, key="k_boy")
+    kilo = st.number_input("Vücut Ağırlığı (kg)", 10.0, 300.0, 60.0, 0.5, key="k_kilo")
     pals = {"Yatağa Bağımlı / Hareketsiz (1.2)": 1.2, "Hafif Aktif / Masa Başı (1.375)": 1.375, "Orta Aktif / Düzenli Yürüyüş (1.55)": 1.55, "Çok Aktif / Ağır Egzersiz (1.725)": 1.725}
-    pal = pals[st.selectbox("Fiziksel Aktivite Düzeyi (PAL)", list(pals.keys()), index=1)]
+    pal = pals[st.selectbox("Fiziksel Aktivite Düzeyi (PAL)", list(pals.keys()), index=1, key="k_pal")]
+
     arsiv = arsiv_yukle()
     c_ar1, c_ar2 = st.columns(2)
     if c_ar1.button("💾 Kaydet", use_container_width=True):
@@ -326,6 +364,11 @@ with st.sidebar:
         secili_kayit = st.selectbox("Kayıtlı Danışanlar", list(arsiv.keys()))
         c_y1, c_s1 = st.columns(2)
         if c_y1.button("📂 Yükle", use_container_width=True):
+            veri = arsiv[secili_kayit]
+            veri["ad_kod"] = secili_kayit
+            st.session_state["bekleyen_yukleme"] = veri
+            st.rerun()
+
             veri = arsiv[secili_kayit]
             veri["ad_kod"] = secili_kayit
             st.session_state.list = veri.get("liste", [])
@@ -356,21 +399,39 @@ KLASOR = os.path.dirname(os.path.abspath(__file__))
 F_ANA = os.path.join(KLASOR, "besinler.csv")
 F_OZEL = os.path.join(KLASOR, "ozel_besinler.csv")
 
+def tamir_metin(s):
+    s = str(s).strip()
+    if "Ã" in s or "Ä" in s or "Å" in s:
+        try:
+            return s.encode("latin1").decode("utf-8")
+        except Exception:
+            return s
+    return s
+
 def hazirla_df(df):
+    if df.empty:
+        return pd.DataFrame(columns=K)
     if df.shape[1] == 1:
         df = df.iloc[:, 0].astype(str).str.split(";", expand=True)
-    if df.shape[1] > 1 and str(df.iloc[0, 0]).strip() == "Kategori":
+    if df.shape[1] > 1 and "Kategori" in str(df.iloc[0, 0]):
         df = df.iloc[1:].reset_index(drop=True)
-    df = df.iloc[:, :len(K)].copy()
-    while df.shape[1] < len(K):
-        df[df.shape[1]] = 0.0
-    df.columns = K
-    for col in K[:2]:
-        df[col] = df[col].astype(str).apply(lambda s: s.encode("latin1").decode("utf-8") if "Ã" in s or "Ä" in s or "Å" in s else s)
-    for col in K[2:]:
-        df[col] = df[col].astype(str).str.replace(",", ".", regex=False)
-        df[col] = pd.to_numeric(df[col], errors="coerce").fillna(0.0)
-    return df
+    
+    veriler = []
+    for i in range(len(df)):
+        satir = df.iloc[i].tolist()
+        if len(satir) < 2 or not str(satir[1]).strip() or str(satir[1]).strip() == "nan":
+            continue
+        while len(satir) < len(K):
+            satir.append("0.0")
+        yeni_satir = [tamir_metin(satir[0]), tamir_metin(satir[1])]
+        for val in satir[2:len(K)]:
+            try:
+                yeni_satir.append(float(str(val).replace(",", ".").strip()))
+            except Exception:
+                yeni_satir.append(0.0)
+        veriler.append(yeni_satir)
+    return pd.DataFrame(veriler, columns=K)
+
 
 def oku_guvenli(dosya):
     for enc in ["utf-8-sig", "utf-8", "cp1254", "latin1"]:
